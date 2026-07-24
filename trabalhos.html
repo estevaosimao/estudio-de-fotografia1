@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossos Trabalhos - Studio Moçambicano Fotografia</title>
+    
+    <!-- Fonte Google: Advent Pro -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Advent+Pro:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome (Ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Estilo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO (HEADER) -->
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="studiom.png" alt="Studio Moçambicano Fotografia">
+            </a>
+        </div>
+        
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobrenos.html">Sobre Nós</a></li>
+                <li><a href="index.html#solucoes">Nossas Soluções</a></li>
+                <li><a href="trabalhos.html" class="active">Trabalhos</a></li>
+                <li><a href="index.html#depoimentos">Depoimentos</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-btn">
+            <a href="index.html#contato" class="btn btn-header">Fale Conosco</a>
+        </div>
+    </header>
+
+    <!-- BANNER DA PÁGINA TRABALHOS -->
+    <section class="page-banner text-center">
+        <div class="container">
+            <h1>Nossos Projetos</h1>
+            <p class="banner-subtitle">Confira alguns dos trabalhos que já realizamos:</p>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE TRABALHOS EM CATEGORIAS COM SLIDER -->
+    <section class="trabalhos-grid-section">
+        <div class="container">
+            <div class="trabalhos-grid">
+
+                <!-- CARD 1: CASAMENTOS -->
+                <div class="trabalho-card">
+                    <h2 class="trabalho-title">Casamentos</h2>
+                    <div class="carousel-container">
+                        <button class="carousel-arrow prev" onclick="mudarSlide(this, -1)">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div class="carousel-slides">
+                            <img src="c1.jpg" class="slide-img active" alt="Casamento 1">
+                            <img src="c2.jpg" class="slide-img" alt="Casamento 2">
+                            <img src="c3.jpg" class="slide-img" alt="Casamento 3">
+                            <img src="c4.jpg" class="slide-img" alt="Casamento 4">
+                        </div>
+                        <button class="carousel-arrow next" onclick="mudarSlide(this, 1)">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CARD 2: EVENTOS -->
+                <div class="trabalho-card">
+                    <h2 class="trabalho-title">Eventos</h2>
+                    <div class="carousel-container">
+                        <button class="carousel-arrow prev" onclick="mudarSlide(this, -1)">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div class="carousel-slides">
+                            <img src="evento1.png" class="slide-img active" alt="Evento 1">
+                            <img src="evento2.jpg" class="slide-img" alt="Evento 2">
+                            <img src="evento3.jpg" class="slide-img" alt="Evento 3">
+                            <img src="evento4.png" class="slide-img" alt="Evento 4">
+                        </div>
+                        <button class="carousel-arrow next" onclick="mudarSlide(this, 1)">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CARD 3: ENSAIO CORPORATIVO -->
+                <div class="trabalho-card">
+                    <h2 class="trabalho-title">Ensaio Corporativo</h2>
+                    <div class="carousel-container">
+                        <button class="carousel-arrow prev" onclick="mudarSlide(this, -1)">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div class="carousel-slides">
+                            <img src="corporativo1.png" class="slide-img active" alt="Corporativo 1">
+                            <img src="corporativo2.jpg" class="slide-img" alt="Corporativo 2">
+                            <img src="corporativo3.jpg" class="slide-img" alt="Corporativo 3">
+                            <img src="corporativo4.jpg" class="slide-img" alt="Corporativo 4">
+                        </div>
+                        <button class="carousel-arrow next" onclick="mudarSlide(this, 1)">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CARD 4: FESTA INFANTIL -->
+                <div class="trabalho-card">
+                    <h2 class="trabalho-title">Festa Infantil</h2>
+                    <div class="carousel-container">
+                        <button class="carousel-arrow prev" onclick="mudarSlide(this, -1)">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div class="carousel-slides">
+                            <img src="Infantil.1jpg.jpg" class="slide-img active" alt="Infantil 1">
+                            <img src="Infantil.2.png" class="slide-img" alt="Infantil 2">
+                            <img src="Infantil.3.png" class="slide-img" alt="Infantil 3">
+                            <img src="Infantil.4.png" class="slide-img" alt="Infantil 4">
+                        </div>
+                        <button class="carousel-arrow next" onclick="mudarSlide(this, 1)">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CARD 5: ENSAIOS DE FAMÍLIA -->
+                <div class="trabalho-card">
+                    <h2 class="trabalho-title">Ensaios de Família</h2>
+                    <div class="carousel-container">
+                        <button class="carousel-arrow prev" onclick="mudarSlide(this, -1)">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div class="carousel-slides">
+                            <img src="familiar1.jpg" class="slide-img active" alt="Família 1">
+                            <img src="familiar2.png" class="slide-img" alt="Família 2">
+                            <img src="familiar3.jpg" class="slide-img" alt="Família 3">
+                            <img src="familiar4.jpg" class="slide-img" alt="Família 4">
+                        </div>
+                        <button class="carousel-arrow next" onclick="mudarSlide(this, 1)">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CARD 6: FOTOS COMERCIAIS -->
+                <div class="trabalho-card">
+                    <h2 class="trabalho-title">Fotos Comerciais</h2>
+                    <div class="carousel-container">
+                        <button class="carousel-arrow prev" onclick="mudarSlide(this, -1)">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div class="carousel-slides">
+                            <img src="Comercial1.jpg" class="slide-img active" alt="Comercial 1">
+                            <img src="Comercial2.png" class="slide-img" alt="Comercial 2">
+                            <img src="Comercial3.jpg" class="slide-img" alt="Comercial 3">
+                            <img src="Comercial4.jpg" class="slide-img" alt="Comercial 4">
+                        </div>
+                        <button class="carousel-arrow next" onclick="mudarSlide(this, 1)">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ (FOOTER) -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col col-brand">
+                    <img src="studiom.png" alt="Studio Moçambicano Fotografia" class="footer-logo">
+                    <p>Transformando momentos em memórias inesquecíveis através da arte da fotografia e filmagem.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="sobrenos.html">Sobre Nós</a></li>
+                        <li><a href="index.html#solucoes">Nossas Soluções</a></li>
+                        <li><a href="trabalhos.html">Trabalhos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Serviços</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#solucoes">Fotografia de Casamentos</a></li>
+                        <li><a href="index.html#solucoes">Ensaios Pessoais</a></li>
+                        <li><a href="index.html#solucoes">Eventos Corporativos</a></li>
+                        <li><a href="index.html#solucoes">Filmagem Profissional</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Contato</h4>
+                    <p class="footer-info"><i class="fa-solid fa-phone"></i> (258) 85 884 2932</p>
+                    <p class="footer-info"><i class="fa-regular fa-envelope"></i> contato@studiomocambicano.co.mz</p>
+                    <p class="footer-info"><i class="fa-solid fa-location-dot"></i> Maputo - Moçambique</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Redes Sociais</h4>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; Todos os direitos reservados - Studio Moçambicano Fotografia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT DO CARROSSEL DE FOTOS -->
+    <script>
+        function mudarSlide(button, direcao) {
+            const container = button.closest('.carousel-container');
+            const slides = container.querySelectorAll('.slide-img');
+            let indexAtual = Array.from(slides).findIndex(slide => slide.classList.contains('active'));
+            
+            slides[indexAtual].classList.remove('active');
+            
+            indexAtual = (indexAtual + direcao + slides.length) % slides.length;
+            
+            slides[indexAtual].classList.add('active');
+        }
+    </script>
+</body>
+</html>

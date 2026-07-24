@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Moçambicano - Fotografia</title>
+    
+    <!-- Importação da Nova Fonte: Advent Pro -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Advent+Pro:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Ícones (FontAwesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO (HEADER) -->
+    <header class="header">
+        <div class="logo">
+            <a href="#home">
+                <img src="studiom.png" alt="Studio Moçambicano Fotografia">
+            </a>
+        </div>
+        
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+              <!-- Troque de <a href="#sobre"> por: -->
+<li><a href="sobrenos.html">Sobre Nós</a></li>
+                <li><a href="#solucoes">Nossas Soluções</a></li>
+            <li><a href="trabalhos.html">Trabalhos</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-btn">
+            <a href="#contato" class="btn btn-header">Fale Conosco</a>
+        </div>
+    </header>
+
+    <!-- SEÇÃO PRINCIPAL (HERO / HOME) -->
+    <section id="home" class="hero">
+        <!-- Fundo com Slideshow (6 Imagens) -->
+        <div class="hero-slideshow">
+            <div class="slide active" style="background-image: url('1.png');"></div>
+            <div class="slide" style="background-image: url('2.png');"></div>
+            <div class="slide" style="background-image: url('3.png');"></div>
+            <div class="slide" style="background-image: url('4.png');"></div>
+            <div class="slide" style="background-image: url('5.png');"></div>
+            <div class="slide" style="background-image: url('6.png');"></div>
+        </div>
+
+        <!-- Camada escura sobre a imagem para o texto dar leitura -->
+        <div class="overlay"></div>
+
+        <!-- Conteúdo Central -->
+        <div class="hero-content">
+            <h1>Transformando momentos em memórias eternas.</h1>
+            <p class="hero-subtitle">FOTÓGRAFO DE EVENTOS EM MOÇAMBIQUE</p>
+            
+            <a href="#contato" class="btn btn-main">
+                Entre em Contato <i class="fa-brands fa-whatsapp"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- SEÇÃO NOSSOS DIFERENCIAIS (POR QUE NÓS?) -->
+    <section id="sobre" class="diferenciais-section">
+        <div class="container">
+            
+            <!-- Cabeçalho da Seção -->
+            <div class="section-header">
+                <span class="section-tag">POR QUE NÓS?</span>
+                <h2 class="section-title">Nossos Diferenciais</h2>
+                <p class="section-subtitle">Imagine, sonhe, registre: seus momentos eternizados com perfeição.</p>
+            </div>
+
+            <!-- Grid de Cartões -->
+            <div class="diferenciais-grid">
+                
+                <!-- Card 1 -->
+                <div class="diferencial-card">
+                    <div class="card-icon">
+                        <!-- Imagem principal SVG. Se falhar, mostra o ícone da tag <i> -->
+                        <img src="photo-camera.svg" alt="Equipamentos" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <i class="fa-solid fa-camera-retro" style="display:none;"></i>
+                    </div>
+                    <h3>EQUIPAMENTOS DE ALTA QUALIDADE</h3>
+                    <p>Utilizamos equipamentos de ponta para garantir imagens nítidas, vibrantes e de altíssima qualidade.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="diferencial-card">
+                    <div class="card-icon">
+                        <img src="gerente.svg" alt="Olhar Especializado" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <i class="fa-solid fa-user-check" style="display:none;"></i>
+                    </div>
+                    <h3>OLHAR ESPECIALIZADO</h3>
+                    <p>Não encontrou o estilo que buscava? Adaptamos nosso trabalho para capturar exatamente o que você deseja.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="diferencial-card">
+                    <div class="card-icon">
+                        <img src="tempo.svg" alt="Compromisso com Prazos" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <i class="fa-regular fa-clock" style="display:none;"></i>
+                    </div>
+                    <h3>COMPROMISSO COM PRAZOS</h3>
+                    <p>Entregamos seus ensaios e álbuns no prazo combinado, sem comprometer a qualidade.</p>
+                </div>
+
+                <!-- Card 4 (Destaque Ciano) -->
+                <div class="diferencial-card highlight-card">
+                    <div class="card-icon">
+                        <img src="luxo.svg" alt="Estilo Exclusivo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <i class="fa-regular fa-gem" style="display:none;"></i>
+                    </div>
+                    <h3>ESTILO EXCLUSIVO E SOFISTICADO</h3>
+                    <p>Nossas fotos são mais que registros; são obras de arte que unem técnica e emoção em cada detalhe.</p>
+                </div>
+
+            </div>
+    </section>
+
+    <!-- SEÇÃO PLANEJAMENTO & PRODUÇÃO -->
+    <section id="planejamento" class="planejamento-section">
+        <div class="container">
+            
+            <!-- Cabeçalho da Seção -->
+            <div class="section-header dark-text">
+                <span class="section-tag dark-tag">PLANEJAMENTO & PRODUÇÃO</span>
+                <h2 class="section-title">Estamos juntos com você do início ao fim do projeto</h2>
+            </div>
+
+            <!-- Grid de Processos (Cards) -->
+            <div class="diferenciais-grid">
+                
+                <!-- Card 01 - BRIEFING -->
+                <div class="diferencial-card">
+                    <div class="card-icon">
+                        <img src="design.svg" alt="Briefing" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <i class="fa-solid fa-compass-drafting" style="display:none;"></i>
+                    </div>
+                    <h3>01. BRIEFING</h3>
+                    <p>Entendemos suas ideias e referências para planejar cada detalhe do ensaio, garantindo que suas expectativas sejam superadas.</p>
+                </div>
+
+                <!-- Card 02 - PRÉ-PRODUÇÃO -->
+                <div class="diferencial-card">
+                    <div class="card-icon">
+                        <img src="gerente.svg" alt="Pré-Produção" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <i class="fa-solid fa-user-check" style="display:none;"></i>
+                    </div>
+                    <h3>02. PRÉ-PRODUÇÃO</h3>
+                    <p>Escolhemos os cenários, iluminação e acessórios perfeitos para criar imagens que refletem sua personalidade ou marca.</p>
+                </div>
+
+                <!-- Card 03 - SESSÃO FOTOGRÁFICA -->
+                <div class="diferencial-card">
+                    <div class="card-icon">
+                        <!-- Na sua imagem, o ícone 2 e 3 são iguais. Estou usando gerente.svg aqui também -->
+                        <img src="gerente.svg" alt="Sessão Fotográfica" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <i class="fa-solid fa-camera" style="display:none;"></i>
+                    </div>
+                    <h3>03. SESSÃO FOTOGRÁFICA</h3>
+                    <p>Com técnica e criatividade, capturamos os melhores momentos, explorando ângulos, luzes e emoções únicas.</p>
+                </div>
+
+                <!-- Card 04 - PÓS-PRODUÇÃO (Destaque Ciano) -->
+                <div class="diferencial-card highlight-card">
+                    <div class="card-icon">
+                        <img src="luxo.svg" alt="Pós-Produção" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <i class="fa-regular fa-gem" style="display:none;"></i>
+                    </div>
+                    <h3>04. PÓS-PRODUÇÃO</h3>
+                    <p>Trabalhamos cuidadosamente na edição para entregar imagens impecáveis e fiéis ao estilo desejado.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DEPOIMENTOS -->
+    <!-- SEÇÃO DEPOIMENTOS -->
+    <section id="depoimentos" class="depoimentos-section">
+        <div class="container">
+            
+            <!-- Cabeçalho -->
+            <div class="section-header dark-text">
+                <span class="section-tag dark-tag">DEPOIMENTOS</span>
+                <h2 class="section-title dark-title-green">Clientes que confiaram no nosso trabalho</h2>
+            </div>
+        </div>
+
+        <!-- Container do Carrossel Automático Infinito -->
+        <div class="depoimentos-carousel-wrapper">
+            <div class="depoimentos-track">
+                
+                <!-- Depoimento 1 (Bruna Gueded) -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-info">
+                            <img src="bruna.png" alt="Bruna Gueded" class="avatar" onerror="this.src='https://via.placeholder.com/45'">
+                            <div class="user-text">
+                                <h4>Bruna Gueded</h4>
+                                <span class="review-time">1 ano atrás</span>
+                            </div>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="google-icon">
+                    </div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-circle-check verified-icon"></i>
+                    </div>
+                    <p class="review-text">Simplesmente impecável! O ensaio fotográfico superou todas as expectativas. Profissionais atenciosos e entrega super rápida.</p>
+                </div>
+
+                <!-- Depoimento 2 (Guilherme Augusto) -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-info">
+                            <img src="guilherme.png" alt="Guilherme Augusto" class="avatar" onerror="this.src='https://via.placeholder.com/45'">
+                            <div class="user-text">
+                                <h4>Guilherme Augusto</h4>
+                                <span class="review-time">1 ano atrás</span>
+                            </div>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="google-icon">
+                    </div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-circle-check verified-icon"></i>
+                    </div>
+                    <p class="review-text">Trabalho de altíssimo nível. A atenção aos detalhes na iluminação e edição fez toda a diferença nas fotos da minha marca.</p>
+                </div>
+
+                <!-- Depoimento 3 (Kessy Cunha) -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-info">
+                            <img src="kessy.png" alt="Kessy Cunha" class="avatar" onerror="this.src='https://via.placeholder.com/45'">
+                            <div class="user-text">
+                                <h4>Kessy Cunha</h4>
+                                <span class="review-time">1 ano atrás</span>
+                            </div>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="google-icon">
+                    </div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-circle-check verified-icon"></i>
+                    </div>
+                    <p class="review-text">Ambiente acolhedor e equipe extremamente profissional. Me senti super à vontade durante o ensaio. Recomendo de olhos fechados!</p>
+                </div>
+
+                <!-- Depoimento 4 (Dulce Helena) -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-info">
+                            <img src="dulce.png" alt="Dulce Helena" class="avatar" onerror="this.src='https://via.placeholder.com/45'">
+                            <div class="user-text">
+                                <h4>Dulce Helena</h4>
+                                <span class="review-time">1 ano atrás</span>
+                            </div>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="google-icon">
+                    </div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-circle-check verified-icon"></i>
+                    </div>
+                    <p class="review-text">Muito bom! Capturaram a essência da nossa família com muita delicemor e sensibilidade. As fotos ficaram lindas demais.</p>
+                </div>
+
+                <!-- Depoimento 5 (Diego Marcelo) -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-info">
+                            <img src="diogo.png" alt="Diego Marcelo" class="avatar" onerror="this.src='https://via.placeholder.com/45'">
+                            <div class="user-text">
+                                <h4>Diego Marcelo</h4>
+                                <span class="review-time">1 ano atrás</span>
+                            </div>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="google-icon">
+                    </div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-circle-check verified-icon"></i>
+                    </div>
+                    <p class="review-text">Excelente custo-benefício e qualidade fora do comum. Equipamentos modernos e resultado final surpreendente.</p>
+                </div>
+
+                <!-- DUPLICAÇÃO DOS CARDS PARA FAZER O LOOP INFINITO PERFEITO -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-info">
+                            <img src="bruna.png" alt="Bruna Gueded" class="avatar">
+                            <div class="user-text">
+                                <h4>Bruna Gueded</h4>
+                                <span class="review-time">1 ano atrás</span>
+                            </div>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="google-icon">
+                    </div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-circle-check verified-icon"></i>
+                    </div>
+                    <p class="review-text">Simplesmente impecável! O ensaio fotográfico superou todas as expectativas. Profissionais atenciosos.</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Curva Preta de transição no final -->
+        <div class="section-curved-bottom-dark">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120C480 30 960 30 1440 120V120H0V120Z" fill="#111111"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- SEÇÃO NOSSAS SOLUÇÕES (SERVIÇOS) -->
+    <section id="solucoes" class="solucoes-section">
+        <div class="container">
+            
+            <!-- Cabeçalho da Seção -->
+            <div class="section-header">
+                <span class="section-tag">NOSSAS SOLUÇÕES</span>
+                <h2 class="section-title">Nossas Soluções</h2>
+                <p class="section-subtitle">Mais do que fotos, capturamos a essência e os melhores momentos da sua história</p>
+            </div>
+
+            <!-- Grid de Soluções (6 Cards: 3 Colunas x 2 Linhas) -->
+            <div class="solucoes-grid">
+                
+                <!-- Card 1: Fotografia de Casamentos -->
+                <div class="solucao-card">
+                    <div class="solucao-img">
+                        <img src="marriage.jpg" alt="Fotografia de Casamentos" onerror="this.src='https://via.placeholder.com/400x250'">
+                    </div>
+                    <div class="solucao-info">
+                        <h3>Fotografia de Casamentos</h3>
+                        <p>Capture cada detalhe do seu grande dia com fotos que refletem o amor, a emoção e a beleza do momento. Criamos memórias que durarão para sempre.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Ensaios Individuais e Familiares -->
+                <div class="solucao-card">
+                    <div class="solucao-img">
+                        <img src="family.jpg" alt="Ensaios Individuais e Familiares" onerror="this.src='https://via.placeholder.com/400x250'">
+                    </div>
+                    <div class="solucao-info">
+                        <h3>Ensaios Individuais e Familiares</h3>
+                        <p>Retrate momentos únicos da sua vida em ensaios personalizados que combinam criatividade e autenticidade, seja para marcar fases especiais ou celebrar conexões familiares.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Fotografia Comercial -->
+                <div class="solucao-card">
+                    <div class="solucao-img">
+                        <img src="comercial.jpg" alt="Fotografia Comercial" onerror="this.src='https://via.placeholder.com/400x250'">
+                    </div>
+                    <div class="solucao-info">
+                        <h3>Fotografia Comercial</h3>
+                        <p>Fortaleça a imagem da sua marca com fotos profissionais que destacam seus produtos, serviços e espaços, ajudando a atrair e conquistar mais clientes.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Fotografia de Eventos -->
+                <div class="solucao-card">
+                    <div class="solucao-img">
+                        <img src="evento.jpg" alt="Fotografia de Eventos" onerror="this.src='https://via.placeholder.com/400x250'">
+                    </div>
+                    <div class="solucao-info">
+                        <h3>Fotografia de Eventos</h3>
+                        <p>Registre a energia e os momentos marcantes do seu evento, seja ele corporativo, social ou cultural. Nossas fotos capturam cada detalhe, garantindo lembranças inesquecíveis.</p>
+                    </div>
+                </div>
+
+                <!-- Card 5: Ensaios Corporativos -->
+                <div class="solucao-card">
+                    <div class="solucao-img">
+                        <img src="corporate.jpg" alt="Ensaios Corporativos" onerror="this.src='https://via.placeholder.com/400x250'">
+                    </div>
+                    <div class="solucao-info">
+                        <h3>Ensaios Corporativos</h3>
+                        <p>Transforme a identidade visual da sua empresa com retratos corporativos de alto padrão, que comunicam profissionalismo e autenticidade.</p>
+                    </div>
+                </div>
+
+                <!-- Card 6: Consultoria de Imagem -->
+                <div class="solucao-card">
+                    <div class="solucao-img">
+                        <img src="consultoria.jpg" alt="Consultoria de Imagem" onerror="this.src='https://via.placeholder.com/400x250'">
+                    </div>
+                    <div class="solucao-info">
+                        <h3>Consultoria de Imagem</h3>
+                        <p>Precisa de ajuda para definir o estilo ou planejamento do seu ensaio? Nossa consultoria especializada guia você desde a concepção até a entrega final, garantindo resultados impecáveis.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Botão Pedir Orçamento -->
+            <div class="solucoes-btn-wrapper">
+                <a href="#contato" class="btn btn-main">
+                    Pedir Orçamento <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SEÇÃO FILMAGEM PROFISSIONAL -->
+    <section id="filmagem" class="filmagem-section">
+        
+        <!-- Vídeo de Fundo em Loop -->
+        <video class="filmagem-video-bg" autoplay loop muted playsinline>
+            <source src="bvideo.mp4" type="video/mp4">
+        </video>
+        
+        <!-- Camada Clara sobre o Vídeo -->
+        <div class="filmagem-overlay"></div>
+
+        <div class="container filmagem-container">
+            
+            <!-- Cabeçalho da Seção -->
+            <div class="section-header dark-text">
+                <span class="section-tag dark-tag">DANDO VIDA ÀS SUAS MEMÓRIAS</span>
+                <h2 class="section-title dark-title-green">Filmagem Profissional</h2>
+                <p class="section-subtitle dark-subtitle">
+                    Porque algumas histórias merecem ser contadas em movimento, oferecemos um serviço de filmagem profissional que transforma seus momentos em filmes emocionantes e cheios de significado.
+                </p>
+            </div>
+
+            <!-- Grid 2x2 de Cards -->
+            <div class="filmagem-grid">
+                
+                <!-- Card 1 (Ciano) -->
+                <div class="filmagem-card card-cyan">
+                    <div class="filmagem-icon">
+                        <img src="design.svg" alt="Qualidade Cinematográfica">
+                    </div>
+                    <h3>QUALIDADE CINEMATOGRÁFICA</h3>
+                    <p>Gravações impecáveis com equipamentos de ponta para resultados incríveis.</p>
+                </div>
+
+                <!-- Card 2 (Escuro) -->
+                <div class="filmagem-card card-dark">
+                    <div class="filmagem-icon">
+                        <img src="gerente.svg" alt="Captação de Emoções">
+                    </div>
+                    <h3>CAPTAÇÃO DE EMOÇÕES</h3>
+                    <p>Registramos não apenas imagens, mas também os sons, expressões e detalhes que fazem toda a diferença.</p>
+                </div>
+
+                <!-- Card 3 (Escuro) -->
+                <div class="filmagem-card card-dark">
+                    <div class="filmagem-icon">
+                        <img src="gerente.svg" alt="Edição Profissional">
+                    </div>
+                    <h3>EDIÇÃO PROFISSIONAL</h3>
+                    <p>Com técnica e criatividade, capturamos os melhores momentos, explorando ângulos, luzes e emoções únicas.</p>
+                </div>
+
+                <!-- Card 4 (Ciano) -->
+                <div class="filmagem-card card-cyan">
+                    <div class="filmagem-icon">
+                        <img src="luxo.svg" alt="Quando Contratar">
+                    </div>
+                    <h3>QUANDO CONTRATAR A FILMAGEM?</h3>
+                    <p>Casamentos e celebrações especiais, eventos corporativos e lançamentos. Projetos pessoais e criativos.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SEÇÃO NOSSOS TRABALHOS (LOOP CONTÍNUO) -->
+<section id="trabalhos" class="trabalhos-section">
+    <div class="container">
+        
+        <!-- Cabeçalho da Seção -->
+        <div class="trabalhos-header">
+            <h2 class="trabalhos-title">Nossos Trabalhos</h2>
+            <p class="trabalhos-subtitle">Confira alguns dos trabalhos que já realizamos:</p>
+        </div>
+
+    </div>
+
+    <!-- Carrossel de Imagens em Loop (Full Width) -->
+    <div class="trabalhos-slider-container">
+        
+        <!-- Seta Esquerda -->
+        <button class="slider-arrow arrow-left" id="prevProj" aria-label="Anterior">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <!-- Wrapper do Loop -->
+        <div class="trabalhos-loop-wrapper" id="loopWrapper">
+            <div class="trabalhos-track">
+                
+                <!-- PRIMEIRA SEQUÊNCIA (Nomes de arquivos corrigidos) -->
+                <img src="17.png" alt="Festa Infantil">
+                <img src="2 copy.png" alt="Sessão Família">
+                <img src="4 copy.png" alt="Evento e Show">
+                <img src="6.jpg" alt="Casamento">
+                <img src="7.jpg" alt="Ensaio Noivos">
+                <img src="8.jpg" alt="Fotografia de Casamento">
+                <img src="10.png" alt="Retrato Noivos">
+                <img src="12.png" alt="Casamento ao Ar Livre">
+                <img src="13.png" alt="Ensaio na Ponte">
+                <img src="nossos tabalhos (13).png" alt="Retrato Corporativo">
+                <img src="nossos tabalhos (14).png" alt="Executivo">
+                <img src="16.png" alt="Aniversário">
+                <img src="1 copy.png" alt="Família">
+                <img src="3 copy.png" alt="Show Noturno">
+
+                <!-- SEQUÊNCIA DUPLICADA (Para manter o Loop Infinito Perfeito) -->
+                <img src="17.png" alt="Festa Infantil">
+                <img src="2 copy.png" alt="Sessão Família">
+                <img src="4 copy.png" alt="Evento e Show">
+                <img src="6.jpg" alt="Casamento">
+                <img src="7.jpg" alt="Ensaio Noivos">
+                <img src="8.jpg" alt="Fotografia de Casamento">
+                <img src="10.png" alt="Retrato Noivos">
+                <img src="12.png" alt="Casamento ao Ar Livre">
+                <img src="13.png" alt="Ensaio na Ponte">
+                <img src="nossos tabalhos (13).png" alt="Retrato Corporativo">
+                <img src="nossos tabalhos (14).png" alt="Executivo">
+                <img src="16.png" alt="Aniversário">
+                <img src="1 copy.png" alt="Família">
+                <img src="3 copy.png" alt="Show Noturno">
+
+            </div>
+        </div>
+
+        <!-- Seta Direita -->
+        <button class="slider-arrow arrow-right" id="nextProj" aria-label="Próximo">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+    </div>
+
+    <!-- Botão de Ação -->
+    <div class="container">
+        <div class="trabalhos-btn-wrapper">
+            <a href="projetos.html" class="btn-trabalhos">
+                Veja Todos os Trabalhos <i class="fa-regular fa-circle-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- SEÇÃO SOBRE NÓS & NOSSOS NÚMEROS -->
+<section id="sobre-home" class="sobre-home-section">
+    <!-- Imagem de Fundo Suave (b2.png) -->
+    <div class="sobre-bg-overlay" style="background-image: url('b2.png');"></div>
+
+    <div class="container relative-z">
+        
+        <!-- Conteúdo Principal: Texto + Mosaico de Fotos -->
+        <div class="sobre-home-content">
+            
+            <!-- Coluna de Texto (Esquerda) -->
+            <div class="sobre-text-col">
+                <h2 class="section-title text-left">Sobre Nós</h2>
+                
+                <p class="sobre-paragraph">
+                    Transformamos momentos em arte e histórias em memórias inesquecíveis. Mais do que fotógrafos, somos contadores de histórias que capturam a essência de cada instante com sensibilidade e perfeição.
+                </p>
+                
+                <p class="sobre-paragraph">
+                    Nosso trabalho é guiado pela paixão em registrar o que há de mais especial na vida: emoções genuínas, conexões verdadeiras e a beleza única de cada detalhe. Acreditamos que a fotografia vai além de uma imagem; ela é um legado que atravessa o tempo, preservando lembranças e sentimentos.
+                </p>
+
+                <p class="sobre-paragraph">
+                    Com equipamentos de ponta e um olhar criativo, garantimos registros personalizados que traduzem sua personalidade e estilo. Seja para um casamento, ensaio pessoal, evento ou projeto comercial, estamos aqui para criar imagens que falem por si e emocionem por gerações.
+                </p>
+
+                <p class="sobre-highlight">
+                    <strong>Escolha a excelência. Escolha viver seus momentos através de nossas lentes.</strong>
+                </p>
+            </div>
+
+            <!-- Coluna Mosaico de Fotos (Direita) -->
+            <div class="sobre-images-col">
+                <div class="mosaic-left">
+                    <img src="rl1.png" alt="Sobre Nós 1" class="img-top">
+                    <img src="rl2.png" alt="Sobre Nós 2" class="img-bottom">
+                </div>
+                <div class="mosaic-right">
+                    <img src="rl3.jpg" alt="Sobre Nós 3" class="img-tall">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bloco "Nossos Números" -->
+        <div class="nossos-numeros-wrapper">
+            <h2 class="section-title text-center">Nossos Números</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="300">+0</h3>
+                    <p class="stat-label">Clientes satisfeitos</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="500">+0</h3>
+                    <p class="stat-label">Ensaios realizados</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="30000">+0</h3>
+                    <p class="stat-label">Fotos entregues</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SEÇÃO CONTATO -->
+<!-- SEÇÃO CONTATO -->
+<section id="contato" class="contato-section">
+    <div class="container">
+        <div class="contato-wrapper">
+
+            <!-- Coluna de Informações (Esquerda) -->
+            <div class="contato-info-col">
+                <h2 class="section-title text-left">Contato</h2>
+                
+                <ul class="contato-lista">
+                    <li>
+                        <i class="fa-regular fa-envelope"></i>
+                        <span><strong>E-mail:</strong> contato@studiomocambicano.co.mz</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span><strong>Telefone:</strong> (258) 85 884 2932</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span><strong>Endereço:</strong> Sommerschield, Maputo - Moçambique</span>
+                    </li>
+                </ul>
+
+                <a href="https://wa.me/258858842932" target="_blank" class="btn-whatsapp">
+                    Ou Fale Conosco Pelo Whatsapp <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <div class="contato-redes">
+                    <p>Nos acompanhe nas redes:</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna Formulário (Direita) -->
+            <div class="contato-form-card">
+                <h3>Preencha o Formulário</h3>
+                <p class="form-sub">Nossa equipe entrará em contato para realizarmos um orçamento.</p>
+
+                <form class="contato-form">
+                    <input type="text" placeholder="Digite Seu Nome" required>
+                    <input type="email" placeholder="Digite Seu E-mail" required>
+                    <input type="tel" placeholder="Digite Seu Telefone" required>
+                    
+                    <!-- BOTÃO SOLICITAR ORÇAMENTO CORRIGIDO -->
+                    <button type="submit" class="btn-submit">Solicitar Orçamento</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- SEÇÃO MAPA DE LOCALIZAÇÃO -->
+<section class="mapa-section">
+    <div class="mapa-container">
+        <iframe 
+            src="https://maps.google.com/maps?q=Sommerschield,%20Maputo,%20Mozambique&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa de Localização - Sommerschield, Maputo">
+        </iframe>
+    </div>
+</section>
+
+<!-- RODAPÉ (FOOTER) -->
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-grid">
+
+            <!-- Coluna 1: Logo, Slogan e Redes Sociais -->
+            <div class="footer-col footer-brand-col">
+                <img src="studiom.png" alt="Studio Moçambicano" class="footer-logo">
+                <p class="footer-tagline">Fotógrafia profissional em<br><strong>MAPUTO</strong></p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/esbmtech/" target="_blank" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://esbmgroup.co.mz/" target="_blank" aria-label="Pinterest">
+                        <i class="fa-brands fa-pinterest-p"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@esbmtech" target="_blank" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coluna 2: Institucional -->
+            <div class="footer-col">
+                <h4 class="footer-title">Institucional</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#sobre-home">Sobre Nós</a></li>
+                    <li><a href="#solucoes">Nossas Soluções</a></li>
+                    <li><a href="#trabalhos">Nossos Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 3: Nossas Soluções -->
+            <div class="footer-col">
+                <h4 class="footer-title">Nossas Soluções</h4>
+                <ul class="footer-links">
+                    <li><a href="#solucoes">Fotografia de Casamentos</a></li>
+                    <li><a href="#solucoes">Ensaios Individuais e Familiares</a></li>
+                    <li><a href="#solucoes">Fotografia Comercial</a></li>
+                    <li><a href="#solucoes">Fotografia de Eventos</a></li>
+                    <li><a href="#solucoes">Ensaios Corporativos</a></li>
+                    <li><a href="#solucoes">Consultoria de Imagem</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 4: Projetos -->
+            <div class="footer-col">
+                <h4 class="footer-title">Projetos</h4>
+                <ul class="footer-links">
+                    <li><a href="projetos.html">Casamentos</a></li>
+                    <li><a href="projetos.html">Eventos</a></li>
+                    <li><a href="projetos.html">Ensaios Corporativos</a></li>
+                    <li><a href="projetos.html">Festa Infantil</a></li>
+                    <li><a href="projetos.html">Ensaios de Família</a></li>
+                    <li><a href="projetos.html">Fotos Comerciais</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 5: Nossos Contatos -->
+            <div class="footer-col">
+                <h4 class="footer-title">Nossos Contatos</h4>
+                <ul class="footer-contact-list">
+                    <li>
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>contato@studiomocambicano.co.mz</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span>(258) 85 884 2932</span>
+                    </li>
+                    <li>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>(258) 85 884 2932</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Sommerschield, Maputo - Moçambique</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Barra de Direitos Autorais e Políticas -->
+    <div class="footer-bottom">
+        <div class="container footer-bottom-content">
+            <p>Studio Moçambicano Copyright ® 2026 - Todos os Direitos Reservados.</p>
+            <a href="#" class="privacy-link">Políticas de Privacidade</a>
+        </div>
+    </div>
+</footer>
+
+    <!-- Arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
